@@ -1,6 +1,6 @@
 ![Omarillo Logo](https://raw.githubusercontent.com/3rekse/omarillo/master/icon.png)
 ## Omarillo dall'idea di Mr-Coxall la turtle-logo
-[Omarillo Logo Extension Overview] ([https://github.com](https://github.com/3rekse)/3rekse/omarillo/README.md)
+[Omarillo Logo Extension Overview] ([https://github.com](https://github.com/3rekse/omarillo/README.md)
 
 ### I blocchi di Omarillo
 ![Omarillo Logo Blocks](https://raw.githubusercontent.com/3rekse/omarillo/master/assets/OmarilloBlocks.png)
