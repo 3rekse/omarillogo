@@ -1,5 +1,7 @@
 {
     "editor.formatOnType": true,
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true,
     "files.autoSave": "afterDelay",
     "files.watcherExclude": {
         "**/.git/objects/**": true,
@@ -19,5 +21,6 @@
         "**/yotta_modules": true,
         "**/yotta_targets": true,
         "**/pxt_modules": true
-    }
+    },
+    "js/ts.tsdk.path": "node_modules/typescript/lib"
 }
