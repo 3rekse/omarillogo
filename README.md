@@ -1,8 +1,13 @@
-![Omarillo Logo](https://raw.githubusercontent.com/3rekse/omarillo/master/icon.png)
+# Omarillo Logo
+
+![Omarillo Logo](https://raw.githubusercontent.com/3rekse/omarillogo/master/icon.png)
+
 ## Omarillo dall'idea di Mr-Coxall la turtle-logo
+
 [Omarillo Logo Extension Overview](https://github.com/3rekse/omarillo/README.md)
 
 ### I blocchi di Omarillo
+
 ![Omarillo Logo Blocks](https://raw.githubusercontent.com/3rekse/omarillo/master/assets/OmarilloBlocks.png)
 
 Per i nostri studenti la mascotte Omarillo un neurone di intelligenza artificiale
